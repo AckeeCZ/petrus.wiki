@@ -28,19 +28,19 @@
 
 #### Defined in
 
-[src/types/index.ts:293](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L293)
+[src/types/index.ts:290](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L290)
 
 ___
 
 ### initialState
 
-• `Optional` **initialState**: `Partial`<`PetrusEntitiesState`<`User`\>\>
+• `Optional` **initialState**: `Partial`<[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>\>
 
 Initial state of the `entities` reducer.
 
 #### Defined in
 
-[src/types/index.ts:291](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L291)
+[src/types/index.ts:288](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L288)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:273](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L273)
+[src/types/index.ts:270](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L270)
 
 ___
 
@@ -64,7 +64,7 @@ Set a custom storage driver for a given `TokensPersistence`.
 
 #### Defined in
 
-[src/types/index.ts:298](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L298)
+[src/types/index.ts:295](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L295)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:275](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L275)
+[src/types/index.ts:272](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L272)
 
 ___
 
@@ -102,7 +102,7 @@ so you can set it on nested level or on different path.
 
 #### Defined in
 
-[src/types/index.ts:268](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L268)
+[src/types/index.ts:265](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L265)
 
 ___
 
@@ -112,4 +112,4 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:286](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L286)
+[src/types/index.ts:283](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L283)

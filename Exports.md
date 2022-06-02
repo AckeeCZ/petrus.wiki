@@ -14,6 +14,7 @@
 - [AuthenticatedProps](../wiki/AuthenticatedProps)
 - [PetrusConfig](../wiki/PetrusConfig)
 - [PetrusCustomConfig](../wiki/PetrusCustomConfig)
+- [PetrusEntitiesState](../wiki/PetrusEntitiesState)
 
 ### Type Aliases
 
@@ -26,12 +27,9 @@
 
 ### Variables
 
-- [ACTION\_PREFIX](../wiki/Exports#action_prefix)
 - [accessTokenAvailable](../wiki/Exports#accesstokenavailable)
 - [accessTokenSelector](../wiki/Exports#accesstokenselector)
 - [accessTokenUnavailable](../wiki/Exports#accesstokenunavailable)
-- [applyAccessTokenRequest](../wiki/Exports#applyaccesstokenrequest)
-- [applyAccessTokenResolve](../wiki/Exports#applyaccesstokenresolve)
 - [authSessionEnd](../wiki/Exports#authsessionend)
 - [authSessionPause](../wiki/Exports#authsessionpause)
 - [authSessionResume](../wiki/Exports#authsessionresume)
@@ -47,8 +45,6 @@
 - [terminate](../wiki/Exports#terminate)
 - [tokensPersistenceSelector](../wiki/Exports#tokenspersistenceselector)
 - [tokensSelector](../wiki/Exports#tokensselector)
-- [unapplyAccessTokenRequest](../wiki/Exports#unapplyaccesstokenrequest)
-- [unapplyAccessTokenResolve](../wiki/Exports#unapplyaccesstokenresolve)
 
 ### Functions
 
@@ -153,16 +149,6 @@ ___
 
 ## Variables
 
-### ACTION\_PREFIX
-
-• `Const` **ACTION\_PREFIX**: ``"@@petrus/"``
-
-#### Defined in
-
-[src/constants/index.ts:21](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L21)
-
-___
-
 ### accessTokenAvailable
 
 • `Const` **accessTokenAvailable**: `ActionCreatorWithPayload`<{ `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``\>
@@ -190,26 +176,6 @@ ___
 #### Defined in
 
 [src/services/actions/accessTokenAvailability.ts:14](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/accessTokenAvailability.ts#L14)
-
-___
-
-### applyAccessTokenRequest
-
-• `Const` **applyAccessTokenRequest**: `ActionCreatorWithPayload`<{ `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, ``"@@petrus/APPLY_ACCESS_TOKEN_REQUEST"``\>
-
-#### Defined in
-
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L12)
-
-___
-
-### applyAccessTokenResolve
-
-• `Const` **applyAccessTokenResolve**: `ActionCreatorWithoutPayload`<``"@@petrus/APPLY_ACCESS_TOKEN_RESOLVE"``\>
-
-#### Defined in
-
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:17](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L17)
 
 ___
 
@@ -394,7 +360,7 @@ ___
 
 ### tokensPersistenceSelector
 
-• `Const` **tokensPersistenceSelector**: (`state`: {}, ...`params`: []) => [`TokensPersistence`](../wiki/TokensPersistence) & `OutputSelectorFields`<(...`args`: [`PetrusEntitiesState`<`unknown`\>]) => [`NONE`](../wiki/TokensPersistence#none) & { `clearCache`: () => `void`  } & [`LOCAL`](../wiki/TokensPersistence#local) & { `clearCache`: () => `void`  } & [`SESSION`](../wiki/TokensPersistence#session) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
+• `Const` **tokensPersistenceSelector**: (`state`: {}, ...`params`: []) => [`TokensPersistence`](../wiki/TokensPersistence) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`NONE`](../wiki/TokensPersistence#none) & { `clearCache`: () => `void`  } & [`LOCAL`](../wiki/TokensPersistence#local) & { `clearCache`: () => `void`  } & [`SESSION`](../wiki/TokensPersistence#session) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
 
 #### Defined in
 
@@ -404,31 +370,11 @@ ___
 
 ### tokensSelector
 
-• `Const` **tokensSelector**: (`state`: {}, ...`params`: []) => ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens) & `OutputSelectorFields`<(...`args`: [`PetrusEntitiesState`<`unknown`\>]) => [`PetrusTokens`](../wiki/Exports#petrustokens) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
+• `Const` **tokensSelector**: (`state`: {}, ...`params`: []) => ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`PetrusTokens`](../wiki/Exports#petrustokens) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
 
 #### Defined in
 
 [src/services/selectors/tokens.ts:4](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L4)
-
-___
-
-### unapplyAccessTokenRequest
-
-• `Const` **unapplyAccessTokenRequest**: `ActionCreatorWithoutPayload`<``"@@petrus/UNAPPLY_ACCESS_TOKEN_REQUEST"``\>
-
-#### Defined in
-
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:21](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L21)
-
-___
-
-### unapplyAccessTokenResolve
-
-• `Const` **unapplyAccessTokenResolve**: `ActionCreatorWithoutPayload`<``"@@petrus/UNAPPLY_ACCESS_TOKEN_RESOLVE"``\>
-
-#### Defined in
-
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:25](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L25)
 
 ## Functions
 
@@ -580,7 +526,7 @@ ___
 
 ### entitiesSelector
 
-▸ **entitiesSelector**<`AppState`, `User`\>(`state`): `PetrusEntitiesState`<`User`\>
+▸ **entitiesSelector**<`AppState`, `User`\>(`state`): [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>
 
 #### Type parameters
 
@@ -597,7 +543,7 @@ ___
 
 #### Returns
 
-`PetrusEntitiesState`<`User`\>
+[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>
 
 #### Defined in
 
@@ -607,11 +553,11 @@ ___
 
 ### getAccessToken
 
-▸ **getAccessToken**(): `Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `PetrusEntitiesState`<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+▸ **getAccessToken**(): `Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
 
 #### Returns
 
-`Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `PetrusEntitiesState`<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+`Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
 
 #### Defined in
 
