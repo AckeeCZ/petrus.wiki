@@ -357,9 +357,42 @@ ___
 
 • `Const` **setUserWithTokens**: `ActionCreatorWithPreparedPayload`<[user: any, tokens: PetrusTokens], { `tokens`: [`PetrusTokens`](../wiki/Exports#petrustokens) ; `user`: `any`  }, ``"@@petrus/SET_USER_WITH_TOKENS"``, `never`, `never`\>
 
+If there is available an auth. user and tokens (e.g. from a user sign up),
+this action will store these data as they would come from the `authenticate` handler.
+Thus, the user is signed in without an additional API request required.
+
+Note:
+If you dispatch this action when a user is already logged in, the logoutRequest action will be first dispatched and then the flow will continue as usual.
+
+**`example`**
+ ```ts
+  import { put } from 'redux-saga/effects';
+  import { setUserWithTokens } from '@ackee/petrus';
+
+  function* signUp({ email, password }) {
+      const { data } = yield api.post('/auth/sign-up', {
+          email,
+          password,
+      });
+      const { user, accessToken, refreshToken, expiration } = data;
+
+      yield put(
+          setUserWithTokens(user, {
+              accessToken: {
+                  token: accessToken,
+                  expiration,
+              },
+              refreshToken: {
+                  token: refreshToken,
+              },
+          }),
+      );
+  }
+  ```
+
 #### Defined in
 
-[src/modules/auth-session/actions/setUserWithTokens.ts:8](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/auth-session/actions/setUserWithTokens.ts#L8)
+[src/modules/auth-session/actions/setUserWithTokens.ts:41](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/auth-session/actions/setUserWithTokens.ts#L41)
 
 ___
 
@@ -409,9 +442,13 @@ ___
 
 ▸ **authorizable**(`AuthorizableComponent`, `Firewall`, `Loader?`): (`props`: `any`) => `Element`
 
-Use `Authenticated` component instead.
+High order component that based on current state of the `auth` reducer renders one of these components:
 
-**`deprecated`**
+  -   `AuthorizableComponent` it is rendered only if an authorized user had been fetched (-> `state.auth.user`)
+  -   `Firewall` is rendered if application isn't authorized
+  -   `Loader` (optional) is renderer whenever the app can't determinate if it's authorized or not (e.g. when app is loading and it doesn't know yet if tokens are available or not)
+
+**`deprecated`** Use `Authenticated` component instead.
 
 #### Parameters
 
@@ -443,7 +480,7 @@ Use `Authenticated` component instead.
 
 #### Defined in
 
-[src/HOC/authorizable.jsx:13](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/HOC/authorizable.jsx#L13)
+[src/HOC/authorizable.jsx:18](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/HOC/authorizable.jsx#L18)
 
 ___
 
@@ -488,6 +525,10 @@ ___
 
 ▸ **Authenticated**(`__namedParameters`): ``null`` \| `Element`
 
+  -   `children` rendered if `flowType === FlowType.AUTHENTICATED`: valid access token and auth user are available.
+  -   `FallbackComponent` rendered if `flowType === FlowType.ANONYMOUS`: app is unauthorized
+  -   `Loader` renderer whenever the app can't determinate if the `flowType` is `FlowType.AUTHENTICATED` ir `FlowType.ANONYMOUS`: authorized or not.
+
 #### Parameters
 
 | Name | Type |
@@ -500,7 +541,7 @@ ___
 
 #### Defined in
 
-[src/components/Authenticated/Authenticated.tsx:16](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/components/Authenticated/Authenticated.tsx#L16)
+[src/components/Authenticated/Authenticated.tsx:19](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/components/Authenticated/Authenticated.tsx#L19)
 
 ___
 
