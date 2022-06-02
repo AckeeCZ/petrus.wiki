@@ -14,35 +14,19 @@
 - [AuthenticatedProps](../wiki/AuthenticatedProps)
 - [PetrusConfig](../wiki/PetrusConfig)
 - [PetrusCustomConfig](../wiki/PetrusCustomConfig)
-- [PetrusEntitiesState](../wiki/PetrusEntitiesState)
 
 ### Type Aliases
 
-- [DefaultFn](../wiki/Exports#defaultfn)
-- [HandlerReturnValue](../wiki/Exports#handlerreturnvalue)
 - [PetrusCredentials](../wiki/Exports#petruscredentials)
 - [PetrusLogger](../wiki/Exports#petruslogger)
 - [PetrusOAuth](../wiki/Exports#petrusoauth)
 - [PetrusTokens](../wiki/Exports#petrustokens)
 - [PetrusUser](../wiki/Exports#petrususer)
-- [RefreshTokensRequestPayload](../wiki/Exports#refreshtokensrequestpayload)
 - [StorageDriver](../wiki/Exports#storagedriver)
 
 ### Variables
 
-- [ACCESS\_TOKEN\_AVAILABLE](../wiki/Exports#access_token_available)
-- [ACCESS\_TOKEN\_UNAVAILABLE](../wiki/Exports#access_token_unavailable)
 - [ACTION\_PREFIX](../wiki/Exports#action_prefix)
-- [APPLY\_ACCESS\_TOKEN\_REQUEST](../wiki/Exports#apply_access_token_request)
-- [AUTH\_SESSION\_END](../wiki/Exports#auth_session_end)
-- [AUTH\_SESSION\_PAUSE](../wiki/Exports#auth_session_pause)
-- [AUTH\_SESSION\_RESUME](../wiki/Exports#auth_session_resume)
-- [AUTH\_SESSION\_START](../wiki/Exports#auth_session_start)
-- [LOGIN\_FAILURE](../wiki/Exports#login_failure)
-- [LOGIN\_SUCCESS](../wiki/Exports#login_success)
-- [RETRIEVE\_TOKENS\_REQUEST](../wiki/Exports#retrieve_tokens_request)
-- [RETRIEVE\_TOKENS\_RESOLVE](../wiki/Exports#retrieve_tokens_resolve)
-- [UNAPPLY\_ACCESS\_TOKEN\_REQUEST](../wiki/Exports#unapply_access_token_request)
 - [accessTokenAvailable](../wiki/Exports#accesstokenavailable)
 - [accessTokenSelector](../wiki/Exports#accesstokenselector)
 - [accessTokenUnavailable](../wiki/Exports#accesstokenunavailable)
@@ -54,9 +38,7 @@
 - [authSessionStart](../wiki/Exports#authsessionstart)
 - [checkAccessTokenExpiration](../wiki/Exports#checkaccesstokenexpiration)
 - [login](../wiki/Exports#login)
-- [loginRequest](../wiki/Exports#loginrequest)
 - [logout](../wiki/Exports#logout)
-- [logoutRequest](../wiki/Exports#logoutrequest)
 - [retrieveTokensRequest](../wiki/Exports#retrievetokensrequest)
 - [retrieveTokensResolve](../wiki/Exports#retrievetokensresolve)
 - [setTokensPersistence](../wiki/Exports#settokenspersistence)
@@ -84,53 +66,13 @@
 
 ## Type Aliases
 
-### DefaultFn
-
-Ƭ **DefaultFn**: (...`args`: `any`[]) => `any`
-
-#### Type declaration
-
-▸ (...`args`): `any`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `...args` | `any`[] |
-
-##### Returns
-
-`any`
-
-#### Defined in
-
-[src/types/helpers.ts:1](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/helpers.ts#L1)
-
-___
-
-### HandlerReturnValue
-
-Ƭ **HandlerReturnValue**<`R`\>: `R` \| `Promise`<`R`\> \| `Generator`<`unknown`, `R`\>
-
-#### Type parameters
-
-| Name |
-| :------ |
-| `R` |
-
-#### Defined in
-
-[src/types/helpers.ts:3](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/helpers.ts#L3)
-
-___
-
 ### PetrusCredentials
 
 Ƭ **PetrusCredentials**: `any`
 
 #### Defined in
 
-[src/types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/index.ts#L16)
+[src/types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L16)
 
 ___
 
@@ -146,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/index.ts#L10)
+[src/types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L10)
 
 ___
 
@@ -162,7 +104,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/index.ts#L32)
+[src/types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L32)
 
 ___
 
@@ -179,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/index.ts#L18)
+[src/types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L18)
 
 ___
 
@@ -189,17 +131,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/types/index.ts#L14)
-
-___
-
-### RefreshTokensRequestPayload
-
-Ƭ **RefreshTokensRequestPayload**: [`PetrusTokens`](../wiki/Exports#petrustokens) \| `undefined`
-
-#### Defined in
-
-[src/modules/tokens/modules/refreshment/actions/refreshTokens.ts:7](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/refreshment/actions/refreshTokens.ts#L7)
+[src/types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L14)
 
 ___
 
@@ -211,39 +143,15 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `get` | <Key, Value\>(`k`: `Key`) => [`HandlerReturnValue`](../wiki/Exports#handlerreturnvalue)<`void` \| `Value`\> |
-| `remove` | <Key\>(`k`: `Key`) => [`HandlerReturnValue`](../wiki/Exports#handlerreturnvalue)<`void`\> |
-| `set` | <Key, Value\>(`k`: `Key`, `v`: `Value`) => [`HandlerReturnValue`](../wiki/Exports#handlerreturnvalue)<`void`\> |
+| `get` | <Key, Value\>(`k`: `Key`) => `HandlerReturnValue`<`void` \| `Value`\> |
+| `remove` | <Key\>(`k`: `Key`) => `HandlerReturnValue`<`void`\> |
+| `set` | <Key, Value\>(`k`: `Key`, `v`: `Value`) => `HandlerReturnValue`<`void`\> |
 
 #### Defined in
 
-[src/config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/config/types.ts#L3)
+[src/config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/3983b15/src/config/types.ts#L3)
 
 ## Variables
-
-### ACCESS\_TOKEN\_AVAILABLE
-
-• `Const` **ACCESS\_TOKEN\_AVAILABLE**: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``
-
-**`deprecated`** use `accessTokenAvailable.type`
-
-#### Defined in
-
-[src/index.ts:66](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L66)
-
-___
-
-### ACCESS\_TOKEN\_UNAVAILABLE
-
-• `Const` **ACCESS\_TOKEN\_UNAVAILABLE**: ``"@@petrus/ACCESS_TOKEN_UNAVAILABLE"``
-
-**`deprecated`** use `accessTokenUnavailable.type`
-
-#### Defined in
-
-[src/index.ts:71](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L71)
-
-___
 
 ### ACTION\_PREFIX
 
@@ -251,127 +159,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:21](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L21)
-
-___
-
-### APPLY\_ACCESS\_TOKEN\_REQUEST
-
-• `Const` **APPLY\_ACCESS\_TOKEN\_REQUEST**: ``"@@petrus/APPLY_ACCESS_TOKEN_REQUEST"``
-
-**`deprecated`** use `applyAccessTokenRequest.type`
-
-#### Defined in
-
-[src/index.ts:76](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L76)
-
-___
-
-### AUTH\_SESSION\_END
-
-• `Const` **AUTH\_SESSION\_END**: ``"@@petrus/AUTH_SESSION_END"``
-
-**`deprecated`** use `authSessionEnd.type`
-
-#### Defined in
-
-[src/index.ts:51](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L51)
-
-___
-
-### AUTH\_SESSION\_PAUSE
-
-• `Const` **AUTH\_SESSION\_PAUSE**: ``"@@petrus/AUTH_SESSION_PAUSE"``
-
-**`deprecated`** use `authSessionPause.type`
-
-#### Defined in
-
-[src/index.ts:56](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L56)
-
-___
-
-### AUTH\_SESSION\_RESUME
-
-• `Const` **AUTH\_SESSION\_RESUME**: ``"@@petrus/AUTH_SESSION_RESUME"``
-
-**`deprecated`** use `authSessionResume.type`
-
-#### Defined in
-
-[src/index.ts:61](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L61)
-
-___
-
-### AUTH\_SESSION\_START
-
-• `Const` **AUTH\_SESSION\_START**: ``"@@petrus/AUTH_SESSION_START"``
-
-**`deprecated`** use `authSessionStart.type`
-
-#### Defined in
-
-[src/index.ts:46](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L46)
-
-___
-
-### LOGIN\_FAILURE
-
-• `Const` **LOGIN\_FAILURE**: ``"@@petrus/LOGIN_FAILURE"``
-
-**`deprecated`** use `login.failure.type`
-
-#### Defined in
-
-[src/index.ts:41](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L41)
-
-___
-
-### LOGIN\_SUCCESS
-
-• `Const` **LOGIN\_SUCCESS**: ``"@@petrus/LOGIN_SUCCESS"``
-
-**`deprecated`** use `login.success.type`
-
-#### Defined in
-
-[src/index.ts:36](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L36)
-
-___
-
-### RETRIEVE\_TOKENS\_REQUEST
-
-• `Const` **RETRIEVE\_TOKENS\_REQUEST**: ``"@@petrus/RETRIEVE_TOKENS_REQUEST"``
-
-**`deprecated`** use `retrieveTokensRequest.type`
-
-#### Defined in
-
-[src/index.ts:86](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L86)
-
-___
-
-### RETRIEVE\_TOKENS\_RESOLVE
-
-• `Const` **RETRIEVE\_TOKENS\_RESOLVE**: ``"@@petrus/RETRIEVE_TOKENS_RESOLVE"``
-
-**`deprecated`** use `retrieveTokensResolve.type`
-
-#### Defined in
-
-[src/index.ts:91](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L91)
-
-___
-
-### UNAPPLY\_ACCESS\_TOKEN\_REQUEST
-
-• `Const` **UNAPPLY\_ACCESS\_TOKEN\_REQUEST**: ``"@@petrus/UNAPPLY_ACCESS_TOKEN_REQUEST"``
-
-**`deprecated`** use `unapplyAccessTokenRequest.type`
-
-#### Defined in
-
-[src/index.ts:81](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L81)
+[src/constants/index.ts:21](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L21)
 
 ___
 
@@ -381,7 +169,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:10](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/accessTokenAvailability.ts#L10)
+[src/services/actions/accessTokenAvailability.ts:10](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/accessTokenAvailability.ts#L10)
 
 ___
 
@@ -391,7 +179,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:8](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/selectors/tokens.ts#L8)
+[src/services/selectors/tokens.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L8)
 
 ___
 
@@ -401,7 +189,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:14](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/accessTokenAvailability.ts#L14)
+[src/services/actions/accessTokenAvailability.ts:14](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/accessTokenAvailability.ts#L14)
 
 ___
 
@@ -411,7 +199,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:12](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L12)
+[src/modules/tokens/modules/external/actions/applyAccessToken.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L12)
 
 ___
 
@@ -421,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:17](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L17)
+[src/modules/tokens/modules/external/actions/applyAccessToken.ts:17](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L17)
 
 ___
 
@@ -431,7 +219,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:13](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/authSession.ts#L13)
+[src/services/actions/authSession.ts:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L13)
 
 ___
 
@@ -441,7 +229,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:15](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/authSession.ts#L15)
+[src/services/actions/authSession.ts:15](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L15)
 
 ___
 
@@ -451,7 +239,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:17](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/authSession.ts#L17)
+[src/services/actions/authSession.ts:17](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L17)
 
 ___
 
@@ -461,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:11](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/authSession.ts#L11)
+[src/services/actions/authSession.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L11)
 
 ___
 
@@ -471,7 +259,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/refreshment/actions/general.ts:8](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/refreshment/actions/general.ts#L8)
+[src/modules/tokens/modules/refreshment/actions/general.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/refreshment/actions/general.ts#L8)
 
 ___
 
@@ -497,19 +285,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/login.ts:13](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/auth-session/actions/login.ts#L13)
-
-___
-
-### loginRequest
-
-• `Const` **loginRequest**: `ActionCreatorWithPayload`<`any`, ``"@@petrus/LOGIN_REQUEST"``\> = `login.request`
-
-**`deprecated`** use `login.request`
-
-#### Defined in
-
-[src/index.ts:31](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L31)
+[src/modules/auth-session/actions/login.ts:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/login.ts#L13)
 
 ___
 
@@ -535,19 +311,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/logout.ts:12](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/auth-session/actions/logout.ts#L12)
-
-___
-
-### logoutRequest
-
-• `Const` **logoutRequest**: `ActionCreatorWithoutPayload`<``"@@petrus/LOGOUT_REQUEST"``\> = `logout.request`
-
-**`deprecated`** use `logout.request`
-
-#### Defined in
-
-[src/index.ts:26](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/index.ts#L26)
+[src/modules/auth-session/actions/logout.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/logout.ts#L12)
 
 ___
 
@@ -557,7 +321,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:9](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/retrieval/actions/index.ts#L9)
+[src/modules/tokens/modules/retrieval/actions/index.ts:9](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/actions/index.ts#L9)
 
 ___
 
@@ -567,7 +331,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:13](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/retrieval/actions/index.ts#L13)
+[src/modules/tokens/modules/retrieval/actions/index.ts:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/actions/index.ts#L13)
 
 ___
 
@@ -577,7 +341,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/actions/index.ts:9](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/storage/actions/index.ts#L9)
+[src/modules/tokens/modules/storage/actions/index.ts:9](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/storage/actions/index.ts#L9)
 
 ___
 
@@ -587,7 +351,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/setUserWithTokens.ts:5](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/auth-session/actions/setUserWithTokens.ts#L5)
+[src/modules/auth-session/actions/setUserWithTokens.ts:5](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/setUserWithTokens.ts#L5)
 
 ___
 
@@ -614,7 +378,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/config/index.ts#L5)
+[src/config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/3983b15/src/config/index.ts#L5)
 
 ___
 
@@ -624,27 +388,27 @@ ___
 
 #### Defined in
 
-[src/services/actions/control.ts:8](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/actions/control.ts#L8)
+[src/services/actions/control.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/control.ts#L8)
 
 ___
 
 ### tokensPersistenceSelector
 
-• `Const` **tokensPersistenceSelector**: (`state`: {}, ...`params`: []) => [`TokensPersistence`](../wiki/TokensPersistence) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`NONE`](../wiki/TokensPersistence#none) & { `clearCache`: () => `void`  } & [`LOCAL`](../wiki/TokensPersistence#local) & { `clearCache`: () => `void`  } & [`SESSION`](../wiki/TokensPersistence#session) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
+• `Const` **tokensPersistenceSelector**: (`state`: {}, ...`params`: []) => [`TokensPersistence`](../wiki/TokensPersistence) & `OutputSelectorFields`<(...`args`: [`PetrusEntitiesState`<`unknown`\>]) => [`NONE`](../wiki/TokensPersistence#none) & { `clearCache`: () => `void`  } & [`LOCAL`](../wiki/TokensPersistence#local) & { `clearCache`: () => `void`  } & [`SESSION`](../wiki/TokensPersistence#session) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:6](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/selectors/tokens.ts#L6)
+[src/services/selectors/tokens.ts:6](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L6)
 
 ___
 
 ### tokensSelector
 
-• `Const` **tokensSelector**: (`state`: {}, ...`params`: []) => ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`PetrusTokens`](../wiki/Exports#petrustokens) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
+• `Const` **tokensSelector**: (`state`: {}, ...`params`: []) => ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens) & `OutputSelectorFields`<(...`args`: [`PetrusEntitiesState`<`unknown`\>]) => [`PetrusTokens`](../wiki/Exports#petrustokens) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:4](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/selectors/tokens.ts#L4)
+[src/services/selectors/tokens.ts:4](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L4)
 
 ___
 
@@ -654,7 +418,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:21](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L21)
+[src/modules/tokens/modules/external/actions/applyAccessToken.ts:21](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L21)
 
 ___
 
@@ -664,7 +428,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/external/actions/applyAccessToken.ts:25](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L25)
+[src/modules/tokens/modules/external/actions/applyAccessToken.ts:25](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/external/actions/applyAccessToken.ts#L25)
 
 ## Functions
 
@@ -684,7 +448,7 @@ ___
 
 #### Defined in
 
-[src/components/Authenticated/Authenticated.tsx:13](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/components/Authenticated/Authenticated.tsx#L13)
+[src/components/Authenticated/Authenticated.tsx:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/components/Authenticated/Authenticated.tsx#L13)
 
 ___
 
@@ -711,7 +475,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/api.ts:4](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/selectors/api.ts#L4)
+[src/services/selectors/api.ts:4](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/api.ts#L4)
 
 ___
 
@@ -753,7 +517,7 @@ Use `Authenticated` component instead.
 
 #### Defined in
 
-[src/HOC/authorizable.jsx:12](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/HOC/authorizable.jsx#L12)
+[src/HOC/authorizable.jsx:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/HOC/authorizable.jsx#L12)
 
 ___
 
@@ -786,7 +550,7 @@ ___
 
 #### Defined in
 
-[src/configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/configure/index.ts#L11)
+[src/configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/configure/index.ts#L11)
 
 ___
 
@@ -810,13 +574,13 @@ Access token expiration **date** in ISO string format.
 
 #### Defined in
 
-[src/modules/oAuth/utils/createExpirationDate.ts:6](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/oAuth/utils/createExpirationDate.ts#L6)
+[src/modules/oAuth/utils/createExpirationDate.ts:6](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/oAuth/utils/createExpirationDate.ts#L6)
 
 ___
 
 ### entitiesSelector
 
-▸ **entitiesSelector**<`AppState`, `User`\>(`state`): [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>
+▸ **entitiesSelector**<`AppState`, `User`\>(`state`): `PetrusEntitiesState`<`User`\>
 
 #### Type parameters
 
@@ -833,25 +597,25 @@ ___
 
 #### Returns
 
-[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>
+`PetrusEntitiesState`<`User`\>
 
 #### Defined in
 
-[src/services/selectors/entities.ts:4](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/selectors/entities.ts#L4)
+[src/services/selectors/entities.ts:4](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/entities.ts#L4)
 
 ___
 
 ### getAccessToken
 
-▸ **getAccessToken**(): `Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: [`RefreshTokensRequestPayload`](../wiki/Exports#refreshtokensrequestpayload) ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+▸ **getAccessToken**(): `Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `PetrusEntitiesState`<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
 
 #### Returns
 
-`Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: [`RefreshTokensRequestPayload`](../wiki/Exports#refreshtokensrequestpayload) ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+`Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `PetrusEntitiesState`<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
 
 #### Defined in
 
-[src/services/sagas/getAccessToken.ts:47](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/sagas/getAccessToken.ts#L47)
+[src/services/sagas/getAccessToken.ts:47](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/getAccessToken.ts#L47)
 
 ___
 
@@ -865,7 +629,7 @@ ___
 
 #### Defined in
 
-[src/services/sagas/authState/authState.ts:86](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/sagas/authState/authState.ts#L86)
+[src/services/sagas/authState/authState.ts:86](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/authState/authState.ts#L86)
 
 ___
 
@@ -879,7 +643,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:77](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L77)
+[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:77](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L77)
 
 ___
 
@@ -893,7 +657,7 @@ ___
 
 #### Defined in
 
-[src/hooks/useAuthenticated.ts:5](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/hooks/useAuthenticated.ts#L5)
+[src/hooks/useAuthenticated.ts:5](https://github.com/AckeeCZ/petrus/blob/3983b15/src/hooks/useAuthenticated.ts#L5)
 
 ___
 
@@ -905,7 +669,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `Fn` | extends [`DefaultFn`](../wiki/Exports#defaultfn) |
+| `Fn` | extends `DefaultFn` |
 
 #### Parameters
 
@@ -919,4 +683,4 @@ ___
 
 #### Defined in
 
-[src/services/sagas/withAuthSession.ts:18](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/services/sagas/withAuthSession.ts#L18)
+[src/services/sagas/withAuthSession.ts:18](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/withAuthSession.ts#L18)

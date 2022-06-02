@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[src/constants/index.ts:8](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L8)
+[src/constants/index.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L8)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:9](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L9)
+[src/constants/index.ts:9](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L9)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:10](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L10)
+[src/constants/index.ts:10](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L10)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:11](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L11)
+[src/constants/index.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L11)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:12](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/constants/index.ts#L12)
+[src/constants/index.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/constants/index.ts#L12)

@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/constants/index.ts:3](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/storage/constants/index.ts#L3)
+[src/modules/tokens/modules/storage/constants/index.ts:3](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/storage/constants/index.ts#L3)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/constants/index.ts:2](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/storage/constants/index.ts#L2)
+[src/modules/tokens/modules/storage/constants/index.ts:2](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/storage/constants/index.ts#L2)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/constants/index.ts:4](https://github.com/AckeeCZ/petrus/blob/efbdc33/src/modules/tokens/modules/storage/constants/index.ts#L4)
+[src/modules/tokens/modules/storage/constants/index.ts:4](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/storage/constants/index.ts#L4)
