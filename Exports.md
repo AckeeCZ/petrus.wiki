@@ -29,7 +29,7 @@
 
 - [storageDrivers](../wiki/Exports#storagedrivers)
 
-### Redux Action Creator Variables
+### Redux Action Variables
 
 - [accessTokenAvailable](../wiki/Exports#accesstokenavailable)
 - [accessTokenUnavailable](../wiki/Exports#accesstokenunavailable)
@@ -58,9 +58,11 @@
 
 ### Other Functions
 
-- [Authenticated](../wiki/Exports#authenticated)
 - [configure](../wiki/Exports#configure)
-- [createExpirationDate](../wiki/Exports#createexpirationdate)
+
+### React Component Functions
+
+- [Authenticated](../wiki/Exports#authenticated)
 
 ### React Hook Functions
 
@@ -69,7 +71,6 @@
 ### Redux Saga Functions
 
 - [getAccessToken](../wiki/Exports#getaccesstoken)
-- [getAuthStateChannel](../wiki/Exports#getauthstatechannel)
 - [retrieveTokens](../wiki/Exports#retrievetokens)
 - [withAuthSession](../wiki/Exports#withauthsession)
 
@@ -77,6 +78,10 @@
 
 - [apiSelector](../wiki/Exports#apiselector)
 - [entitiesSelector](../wiki/Exports#entitiesselector)
+
+### Utilities Functions
+
+- [createExpirationDate](../wiki/Exports#createexpirationdate)
 
 ## Type Aliases
 
@@ -86,7 +91,7 @@
 
 #### Defined in
 
-[src/types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L16)
+[src/types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L16)
 
 ___
 
@@ -102,7 +107,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L10)
+[src/types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L10)
 
 ___
 
@@ -118,7 +123,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L32)
+[src/types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L32)
 
 ___
 
@@ -135,7 +140,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L18)
+[src/types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L18)
 
 ___
 
@@ -145,7 +150,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/3983b15/src/types/index.ts#L14)
+[src/types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L14)
 
 ___
 
@@ -163,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/3983b15/src/config/types.ts#L3)
+[src/config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/config/types.ts#L3)
 
 ## Other Variables
 
@@ -190,11 +195,11 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/3983b15/src/config/index.ts#L5)
+[src/config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/config/index.ts#L5)
 
 ___
 
-## Redux Action Creator Variables
+## Redux Action Variables
 
 ### accessTokenAvailable
 
@@ -202,7 +207,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/accessTokenAvailability.ts#L13)
+[src/services/actions/accessTokenAvailability.ts:13](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/accessTokenAvailability.ts#L13)
 
 ___
 
@@ -212,7 +217,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:20](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/accessTokenAvailability.ts#L20)
+[src/services/actions/accessTokenAvailability.ts:20](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/accessTokenAvailability.ts#L20)
 
 ___
 
@@ -222,7 +227,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:19](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L19)
+[src/services/actions/authSession.ts:19](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/authSession.ts#L19)
 
 ___
 
@@ -232,7 +237,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:24](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L24)
+[src/services/actions/authSession.ts:24](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/authSession.ts#L24)
 
 ___
 
@@ -242,7 +247,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:29](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L29)
+[src/services/actions/authSession.ts:29](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/authSession.ts#L29)
 
 ___
 
@@ -252,7 +257,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/authSession.ts:14](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/authSession.ts#L14)
+[src/services/actions/authSession.ts:14](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/authSession.ts#L14)
 
 ___
 
@@ -262,7 +267,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/refreshment/actions/general.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/refreshment/actions/general.ts#L11)
+[src/modules/tokens/modules/refreshment/actions/general.ts:11](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/tokens/modules/refreshment/actions/general.ts#L11)
 
 ___
 
@@ -288,7 +293,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/login.ts:16](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/login.ts#L16)
+[src/modules/auth-session/actions/login.ts:16](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/auth-session/actions/login.ts#L16)
 
 ___
 
@@ -314,7 +319,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/logout.ts:15](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/logout.ts#L15)
+[src/modules/auth-session/actions/logout.ts:15](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/auth-session/actions/logout.ts#L15)
 
 ___
 
@@ -324,7 +329,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/actions/index.ts#L12)
+[src/modules/tokens/modules/retrieval/actions/index.ts:12](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/tokens/modules/retrieval/actions/index.ts#L12)
 
 ___
 
@@ -334,7 +339,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:19](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/actions/index.ts#L19)
+[src/modules/tokens/modules/retrieval/actions/index.ts:19](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/tokens/modules/retrieval/actions/index.ts#L19)
 
 ___
 
@@ -344,7 +349,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/actions/index.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/storage/actions/index.ts#L12)
+[src/modules/tokens/modules/storage/actions/index.ts:12](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/tokens/modules/storage/actions/index.ts#L12)
 
 ___
 
@@ -354,7 +359,7 @@ ___
 
 #### Defined in
 
-[src/modules/auth-session/actions/setUserWithTokens.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/auth-session/actions/setUserWithTokens.ts#L8)
+[src/modules/auth-session/actions/setUserWithTokens.ts:8](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/auth-session/actions/setUserWithTokens.ts#L8)
 
 ___
 
@@ -364,7 +369,7 @@ ___
 
 #### Defined in
 
-[src/services/actions/control.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/actions/control.ts#L11)
+[src/services/actions/control.ts:11](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/actions/control.ts#L11)
 
 ___
 
@@ -376,7 +381,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:17](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L17)
+[src/services/selectors/tokens.ts:17](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/selectors/tokens.ts#L17)
 
 ___
 
@@ -386,7 +391,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:12](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L12)
+[src/services/selectors/tokens.ts:12](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/selectors/tokens.ts#L12)
 
 ___
 
@@ -396,7 +401,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/tokens.ts:7](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/tokens.ts#L7)
+[src/services/selectors/tokens.ts:7](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/selectors/tokens.ts#L7)
 
 ## HOC Functions
 
@@ -438,31 +443,11 @@ Use `Authenticated` component instead.
 
 #### Defined in
 
-[src/HOC/authorizable.jsx:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/HOC/authorizable.jsx#L13)
+[src/HOC/authorizable.jsx:13](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/HOC/authorizable.jsx#L13)
 
 ___
 
 ## Other Functions
-
-### Authenticated
-
-▸ **Authenticated**(`__namedParameters`): ``null`` \| `Element`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `__namedParameters` | [`AuthenticatedProps`](../wiki/AuthenticatedProps) |
-
-#### Returns
-
-``null`` \| `Element`
-
-#### Defined in
-
-[src/components/Authenticated/Authenticated.tsx:13](https://github.com/AckeeCZ/petrus/blob/3983b15/src/components/Authenticated/Authenticated.tsx#L13)
-
-___
 
 ### configure
 
@@ -493,31 +478,29 @@ ___
 
 #### Defined in
 
-[src/configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/3983b15/src/configure/index.ts#L11)
+[src/configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/configure/index.ts#L11)
 
 ___
 
-### createExpirationDate
+## React Component Functions
 
-▸ **createExpirationDate**(`expiresIn`): ``null`` \| `string`
+### Authenticated
 
-creates an access token expiration date from expiration timeout value
+▸ **Authenticated**(`__namedParameters`): ``null`` \| `Element`
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `expiresIn` | `undefined` \| ``null`` \| `string` \| `number` | **value** in **ms** when access token expires |
+| Name | Type |
+| :------ | :------ |
+| `__namedParameters` | [`AuthenticatedProps`](../wiki/AuthenticatedProps) |
 
 #### Returns
 
-``null`` \| `string`
-
-Access token expiration **date** in ISO string format.
+``null`` \| `Element`
 
 #### Defined in
 
-[src/modules/oAuth/utils/createExpirationDate.ts:6](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/oAuth/utils/createExpirationDate.ts#L6)
+[src/components/Authenticated/Authenticated.tsx:16](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/components/Authenticated/Authenticated.tsx#L16)
 
 ___
 
@@ -533,7 +516,7 @@ ___
 
 #### Defined in
 
-[src/hooks/useAuthenticated.ts:8](https://github.com/AckeeCZ/petrus/blob/3983b15/src/hooks/useAuthenticated.ts#L8)
+[src/hooks/useAuthenticated.ts:8](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/hooks/useAuthenticated.ts#L8)
 
 ___
 
@@ -549,21 +532,7 @@ ___
 
 #### Defined in
 
-[src/services/sagas/getAccessToken.ts:50](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/getAccessToken.ts#L50)
-
-___
-
-### getAuthStateChannel
-
-▸ **getAuthStateChannel**(): `Generator`<`ActionChannelEffect`, `ActionChannelEffect`, `ActionChannelEffect`\>
-
-#### Returns
-
-`Generator`<`ActionChannelEffect`, `ActionChannelEffect`, `ActionChannelEffect`\>
-
-#### Defined in
-
-[src/services/sagas/authState/authState.ts:89](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/authState/authState.ts#L89)
+[src/services/sagas/getAccessToken.ts:50](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/sagas/getAccessToken.ts#L50)
 
 ___
 
@@ -577,7 +546,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:80](https://github.com/AckeeCZ/petrus/blob/3983b15/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L80)
+[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:80](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L80)
 
 ___
 
@@ -603,7 +572,7 @@ ___
 
 #### Defined in
 
-[src/services/sagas/withAuthSession.ts:21](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/sagas/withAuthSession.ts#L21)
+[src/services/sagas/withAuthSession.ts:21](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/sagas/withAuthSession.ts#L21)
 
 ___
 
@@ -632,7 +601,7 @@ ___
 
 #### Defined in
 
-[src/services/selectors/api.ts:7](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/api.ts#L7)
+[src/services/selectors/api.ts:7](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/selectors/api.ts#L7)
 
 ___
 
@@ -659,4 +628,30 @@ ___
 
 #### Defined in
 
-[src/services/selectors/entities.ts:7](https://github.com/AckeeCZ/petrus/blob/3983b15/src/services/selectors/entities.ts#L7)
+[src/services/selectors/entities.ts:7](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/services/selectors/entities.ts#L7)
+
+___
+
+## Utilities Functions
+
+### createExpirationDate
+
+▸ **createExpirationDate**(`expiresIn`): ``null`` \| `string`
+
+creates an access token expiration date from expiration timeout value
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `expiresIn` | `undefined` \| ``null`` \| `string` \| `number` | **value** in **ms** when access token expires |
+
+#### Returns
+
+``null`` \| `string`
+
+Access token expiration **date** in ISO string format.
+
+#### Defined in
+
+[src/modules/oAuth/utils/createExpirationDate.ts:7](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/modules/oAuth/utils/createExpirationDate.ts#L7)
