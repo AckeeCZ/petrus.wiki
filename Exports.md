@@ -56,12 +56,6 @@
 - [RETRIEVE\_TOKENS\_REQUEST](../wiki/Exports#retrieve_tokens_request)
 - [RETRIEVE\_TOKENS\_RESOLVE](../wiki/Exports#retrieve_tokens_resolve)
 
-### Redux Selector Variables
-
-- [accessTokenSelector](../wiki/Exports#accesstokenselector)
-- [tokensPersistenceSelector](../wiki/Exports#tokenspersistenceselector)
-- [tokensSelector](../wiki/Exports#tokensselector)
-
 ### HOC Functions
 
 - [authorizable](../wiki/Exports#authorizable)
@@ -86,8 +80,11 @@
 
 ### Redux Selector Functions
 
+- [accessTokenSelector](../wiki/Exports#accesstokenselector)
 - [apiSelector](../wiki/Exports#apiselector)
 - [entitiesSelector](../wiki/Exports#entitiesselector)
+- [tokensPersistenceSelector](../wiki/Exports#tokenspersistenceselector)
+- [tokensSelector](../wiki/Exports#tokensselector)
 
 ### Utilities Functions
 
@@ -101,7 +98,7 @@
 
 #### Defined in
 
-[src/types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L16)
+[types/index.ts:16](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L16)
 
 ___
 
@@ -117,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L10)
+[types/index.ts:10](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L10)
 
 ___
 
@@ -133,7 +130,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L32)
+[types/index.ts:32](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L32)
 
 ___
 
@@ -150,7 +147,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L18)
+[types/index.ts:18](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L18)
 
 ___
 
@@ -160,7 +157,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L14)
+[types/index.ts:14](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L14)
 
 ___
 
@@ -178,7 +175,7 @@ ___
 
 #### Defined in
 
-[src/config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/45471db/src/config/types.ts#L3)
+[config/types.ts:3](https://github.com/AckeeCZ/petrus/blob/45471db/src/config/types.ts#L3)
 
 ## Other Variables
 
@@ -205,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/45471db/src/config/index.ts#L5)
+[config/index.ts:5](https://github.com/AckeeCZ/petrus/blob/45471db/src/config/index.ts#L5)
 
 ___
 
@@ -217,9 +214,19 @@ ___
 
 This action will trigger a saga that checks if the access token is expired. If it's, then the access token is refreshed.
 
+**`example`**
+```ts
+import { put } from 'redux-saga/effects';
+import { checkAccessTokenExpiration } from '@ackee/petrus';
+
+export function* saga() {
+  yield put(checkAccessTokenExpiration());
+}
+```
+
 #### Defined in
 
-[src/modules/tokens/modules/refreshment/actions/general.ts:12](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/refreshment/actions/general.ts#L12)
+[modules/tokens/modules/refreshment/actions/general.ts:22](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/refreshment/actions/general.ts#L22)
 
 ___
 
@@ -255,7 +262,7 @@ configure({
 
 #### Defined in
 
-[src/modules/auth-session/actions/login.ts:50](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L50)
+[modules/auth-session/actions/login.ts:50](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L50)
 
 ___
 
@@ -277,7 +284,7 @@ Triggers a user logout flow: tokens are cleared from a persistent storage and an
 
 #### Defined in
 
-[src/modules/auth-session/actions/logout.ts:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/logout.ts#L35)
+[modules/auth-session/actions/logout.ts:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/logout.ts#L35)
 
 ___
 
@@ -320,7 +327,7 @@ If you dispatch this action when a user is already logged in, the logoutRequest 
 
 #### Defined in
 
-[src/modules/auth-session/actions/setUserWithTokens.ts:41](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/setUserWithTokens.ts#L41)
+[modules/auth-session/actions/setUserWithTokens.ts:41](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/setUserWithTokens.ts#L41)
 
 ___
 
@@ -333,7 +340,7 @@ This cancel the saga returned from the `configure` method.
 
 #### Defined in
 
-[src/services/actions/control.ts:14](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/control.ts#L14)
+[services/actions/control.ts:14](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/control.ts#L14)
 
 ___
 
@@ -375,7 +382,7 @@ function* enableTokensPersistence() {
 
 #### Defined in
 
-[src/modules/tokens/modules/storage/actions/index.ts:40](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/storage/actions/index.ts#L40)
+[modules/tokens/modules/storage/actions/index.ts:40](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/storage/actions/index.ts#L40)
 
 ___
 
@@ -389,7 +396,7 @@ When the access token becomes available, this action is dispatched (on LOGIN_SUC
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:28](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/accessTokenAvailability.ts#L28)
+[services/actions/accessTokenAvailability.ts:28](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/accessTokenAvailability.ts#L28)
 
 ___
 
@@ -402,7 +409,7 @@ It's guaranteed that the `ACCESS_TOKEN_UNAVAILABLE` action will be dispatched on
 
 #### Defined in
 
-[src/services/actions/accessTokenAvailability.ts:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/accessTokenAvailability.ts#L35)
+[services/actions/accessTokenAvailability.ts:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/accessTokenAvailability.ts#L35)
 
 ___
 
@@ -414,7 +421,7 @@ The `AUTH_SESSION_END` action is triggered on `AUTH_LOGOUT_SUCCESS` or `REFRESH_
 
 #### Defined in
 
-[src/services/actions/authSession.ts:69](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L69)
+[services/actions/authSession.ts:69](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L69)
 
 ___
 
@@ -426,7 +433,7 @@ This action is triggered on the access token refreshment start.
 
 #### Defined in
 
-[src/services/actions/authSession.ts:55](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L55)
+[services/actions/authSession.ts:55](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L55)
 
 ___
 
@@ -438,7 +445,7 @@ If access token refreshment was successful, `AUTH_SESSION_RESUME` is triggered. 
 
 #### Defined in
 
-[src/services/actions/authSession.ts:62](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L62)
+[services/actions/authSession.ts:62](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L62)
 
 ___
 
@@ -462,7 +469,7 @@ function* watchAuthSession() {
 
 #### Defined in
 
-[src/services/actions/authSession.ts:48](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L48)
+[services/actions/authSession.ts:48](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/actions/authSession.ts#L48)
 
 ___
 
@@ -474,7 +481,7 @@ Triggered on failed login.
 
 #### Defined in
 
-[src/modules/auth-session/actions/login.ts:80](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L80)
+[modules/auth-session/actions/login.ts:80](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L80)
 
 ___
 
@@ -502,7 +509,7 @@ function* handleLogin() {
 
 #### Defined in
 
-[src/modules/auth-session/actions/login.ts:73](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L73)
+[modules/auth-session/actions/login.ts:73](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/auth-session/actions/login.ts#L73)
 
 ___
 
@@ -514,7 +521,7 @@ This action is triggered right before tokens retrieval from a local storage begi
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:27](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/actions/index.ts#L27)
+[modules/tokens/modules/retrieval/actions/index.ts:27](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/actions/index.ts#L27)
 
 ___
 
@@ -526,39 +533,7 @@ This action contains `payload.tokensRetrieved` flag with the tokens retrieval re
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/actions/index.ts:33](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/actions/index.ts#L33)
-
-___
-
-## Redux Selector Variables
-
-### accessTokenSelector
-
-• `Const` **accessTokenSelector**: (`state`: `never`, ...`params`: []) => ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `OutputSelectorFields`<(...`args`: [``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens)]) => { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
-
-#### Defined in
-
-[src/services/selectors/tokens.ts:17](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L17)
-
-___
-
-### tokensPersistenceSelector
-
-• `Const` **tokensPersistenceSelector**: (`state`: {}, ...`params`: []) => [`TokensPersistence`](../wiki/TokensPersistence) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`NONE`](../wiki/TokensPersistence#none) & { `clearCache`: () => `void`  } & [`LOCAL`](../wiki/TokensPersistence#local) & { `clearCache`: () => `void`  } & [`SESSION`](../wiki/TokensPersistence#session) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
-
-#### Defined in
-
-[src/services/selectors/tokens.ts:12](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L12)
-
-___
-
-### tokensSelector
-
-• `Const` **tokensSelector**: (`state`: {}, ...`params`: []) => ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens) & `OutputSelectorFields`<(...`args`: [[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`unknown`\>]) => [`PetrusTokens`](../wiki/Exports#petrustokens) & { `clearCache`: () => `void`  }\> & { `clearCache`: () => `void`  }
-
-#### Defined in
-
-[src/services/selectors/tokens.ts:7](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L7)
+[modules/tokens/modules/retrieval/actions/index.ts:33](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/actions/index.ts#L33)
 
 ## HOC Functions
 
@@ -618,7 +593,7 @@ export default AuthorizedComponent;
 
 #### Defined in
 
-[src/HOC/authorizable.jsx:32](https://github.com/AckeeCZ/petrus/blob/45471db/src/HOC/authorizable.jsx#L32)
+[HOC/authorizable.jsx:32](https://github.com/AckeeCZ/petrus/blob/45471db/src/HOC/authorizable.jsx#L32)
 
 ___
 
@@ -653,7 +628,7 @@ ___
 
 #### Defined in
 
-[src/configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/45471db/src/configure/index.ts#L11)
+[configure/index.ts:11](https://github.com/AckeeCZ/petrus/blob/45471db/src/configure/index.ts#L11)
 
 ___
 
@@ -694,7 +669,7 @@ const MyComponent = () => (
 
 #### Defined in
 
-[src/components/Authenticated/Authenticated.tsx:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/components/Authenticated/Authenticated.tsx#L35)
+[components/Authenticated/Authenticated.tsx:35](https://github.com/AckeeCZ/petrus/blob/45471db/src/components/Authenticated/Authenticated.tsx#L35)
 
 ___
 
@@ -710,7 +685,7 @@ ___
 
 #### Defined in
 
-[src/hooks/useAuthenticated.ts:8](https://github.com/AckeeCZ/petrus/blob/45471db/src/hooks/useAuthenticated.ts#L8)
+[hooks/useAuthenticated.ts:8](https://github.com/AckeeCZ/petrus/blob/45471db/src/hooks/useAuthenticated.ts#L8)
 
 ___
 
@@ -739,7 +714,7 @@ function* mySaga() {
 
 #### Defined in
 
-[src/services/sagas/getAccessToken.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/getAccessToken.ts#L88)
+[services/sagas/getAccessToken.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/getAccessToken.ts#L88)
 
 ___
 
@@ -753,7 +728,7 @@ ___
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L88)
+[modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L88)
 
 ___
 
@@ -794,11 +769,37 @@ export default function* () {
 
 #### Defined in
 
-[src/services/sagas/withAuthSession.ts:40](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/withAuthSession.ts#L40)
+[services/sagas/withAuthSession.ts:40](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/withAuthSession.ts#L40)
 
 ___
 
 ## Redux Selector Functions
+
+### accessTokenSelector
+
+▸ **accessTokenSelector**<`AppState`\>(`state`): ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `AppState` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `state` | `AppState` |
+
+#### Returns
+
+``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>
+
+#### Defined in
+
+[services/selectors/tokens.ts:17](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L17)
+
+___
 
 ### apiSelector
 
@@ -837,7 +838,7 @@ function* selectFetchUser() {
 
 #### Defined in
 
-[src/services/selectors/api.ts:21](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/api.ts#L21)
+[services/selectors/api.ts:21](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/api.ts#L21)
 
 ___
 
@@ -878,7 +879,59 @@ function* selectAuthUser() {
 
 #### Defined in
 
-[src/services/selectors/entities.ts:21](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/entities.ts#L21)
+[services/selectors/entities.ts:21](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/entities.ts#L21)
+
+___
+
+### tokensPersistenceSelector
+
+▸ **tokensPersistenceSelector**<`AppState`\>(`state`): [`TokensPersistence`](../wiki/TokensPersistence)
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `AppState` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `state` | `AppState` |
+
+#### Returns
+
+[`TokensPersistence`](../wiki/TokensPersistence)
+
+#### Defined in
+
+[services/selectors/tokens.ts:11](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L11)
+
+___
+
+### tokensSelector
+
+▸ **tokensSelector**<`AppState`\>(`state`): ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens)
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `AppState` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `state` | `AppState` |
+
+#### Returns
+
+``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens)
+
+#### Defined in
+
+[services/selectors/tokens.ts:6](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/selectors/tokens.ts#L6)
 
 ___
 
@@ -921,4 +974,4 @@ Access token expiration **date** in ISO string format.
 
 #### Defined in
 
-[src/modules/oAuth/utils/createExpirationDate.ts:26](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/oAuth/utils/createExpirationDate.ts#L26)
+[modules/oAuth/utils/createExpirationDate.ts:26](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/oAuth/utils/createExpirationDate.ts#L26)
