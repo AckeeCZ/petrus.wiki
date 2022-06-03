@@ -649,7 +649,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `reducer` | `Reducer`<`CombinedState`<`Object`\>, `AnyAction`\> |
-| `saga` | () => `Generator`<`TakeEffect` \| `CancelEffect` \| `ForkEffect`<`Generator`<`AllEffect`<`Generator`<`AllEffect`<`Generator`<`any`, `void`, `any`\>\>, `void`, `unknown`\> \| `Generator`<`AllEffect`<``false`` \| `Generator`<`AllEffect`<`Generator`<`TakeEffect` \| `CancelEffect` \| `ForkEffect`<`void`\>, `void`, `Task`\>\>, `void`, `unknown`\> \| `Generator`<`PutEffect`<{ `payload`: `undefined` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_REQUEST"``  }\> \| `Generator`<``null`` \| `void` \| `Record`<`string`, `any`\>, `boolean`, `never`\> \| `PutEffect`<{ `payload`: `boolean` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_RESOLVE"``  }\>, `void`, `boolean`\>\>, `void`, `unknown`\>\>, `void`, `unknown`\>\>, `void`, `Task`\> |
+| `saga` | () => `Generator`<`TakeEffect` \| `CancelEffect` \| `ForkEffect`<`Generator`<`AllEffect`<`Generator`<`AllEffect`<``false`` \| `Generator`<`any`, `void`, `unknown`\>\>, `void`, `unknown`\>\>, `void`, `unknown`\>\>, `void`, `Task`\> |
 
 #### Defined in
 
@@ -718,7 +718,7 @@ ___
 
 ### getAccessToken
 
-▸ **getAccessToken**(): `Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+▸ **getAccessToken**(): `Generator`<`any`, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `unknown`\>
 
 Generator function returning PetrusTokens['accessToken'] or `null`.
 
@@ -735,31 +735,31 @@ function* mySaga() {
 
 #### Returns
 
-`Generator`<`TakeEffect` \| `SelectEffect` \| `PutEffect`<{ `payload`: `RefreshTokensRequestPayload` ; `type`: ``"@@petrus/REFRESH_TOKENS_REQUEST"``  }\> \| `RaceEffect`<`ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> \| `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\>\>, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, [`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`any`\> & `ApiState` & { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> & `Partial`<{ `failure`: `ActionCreatorWithPayload`<`Error`, ``"@@petrus/REFRESH_TOKENS_FAILURE"``\> = refreshTokens.failure; `success`: `ActionCreatorWithoutPayload`<``"@@petrus/REFRESH_TOKENS_SUCCESS"``\> = refreshTokens.success }\> & { `payload`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\> ; `type`: ``"@@petrus/ACCESS_TOKEN_AVAILABLE"``  }\>
+`Generator`<`any`, ``null`` \| { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `unknown`\>
 
 #### Defined in
 
-[src/services/sagas/getAccessToken.ts:63](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/getAccessToken.ts#L63)
+[src/services/sagas/getAccessToken.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/getAccessToken.ts#L88)
 
 ___
 
 ### retrieveTokens
 
-▸ **retrieveTokens**(): `Generator`<`PutEffect`<{ `payload`: `undefined` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_REQUEST"``  }\> \| `Generator`<``null`` \| `void` \| `Record`<`string`, `any`\>, `boolean`, `never`\> \| `PutEffect`<{ `payload`: `boolean` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_RESOLVE"``  }\>, `void`, `boolean`\>
+▸ **retrieveTokens**(): `Generator`<`any`, `void`, `unknown`\>
 
 #### Returns
 
-`Generator`<`PutEffect`<{ `payload`: `undefined` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_REQUEST"``  }\> \| `Generator`<``null`` \| `void` \| `Record`<`string`, `any`\>, `boolean`, `never`\> \| `PutEffect`<{ `payload`: `boolean` ; `type`: ``"@@petrus/RETRIEVE_TOKENS_RESOLVE"``  }\>, `void`, `boolean`\>
+`Generator`<`any`, `void`, `unknown`\>
 
 #### Defined in
 
-[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:80](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L80)
+[src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts:88](https://github.com/AckeeCZ/petrus/blob/45471db/src/modules/tokens/modules/retrieval/sagas/retrieveTokens.ts#L88)
 
 ___
 
 ### withAuthSession
 
-▸ **withAuthSession**<`Fn`\>(`task`): `Generator`<`TakeEffect` \| `CancelEffect` \| `ForkEffect`<`void`\>, `void`, `Task`\>
+▸ **withAuthSession**<`Fn`\>(`task`): `Generator`<`any`, `void`, `unknown`\>
 
 A generator function that receives any function as 1st parameter. The provided function will be launched on `AUTH_SESSION_START` action and cancelled on `AUTH_SESSION_END`.
 Note that `withAuthSession` is a blocking task (if you need to make it non-blocking one, use it with `fork` effect).
@@ -790,11 +790,11 @@ export default function* () {
 
 #### Returns
 
-`Generator`<`TakeEffect` \| `CancelEffect` \| `ForkEffect`<`void`\>, `void`, `Task`\>
+`Generator`<`any`, `void`, `unknown`\>
 
 #### Defined in
 
-[src/services/sagas/withAuthSession.ts:36](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/withAuthSession.ts#L36)
+[src/services/sagas/withAuthSession.ts:40](https://github.com/AckeeCZ/petrus/blob/45471db/src/services/sagas/withAuthSession.ts#L40)
 
 ___
 
