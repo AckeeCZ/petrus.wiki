@@ -1,5 +1,15 @@
 # Enumeration: FlowType
 
+`FlowType` gives you current high-level auth. state.
+
+ -   `FlowType.INDETERMINATE` - Flow type hasn't been determined yet. Tokens retrieval is in process.
+ -   `FlowType.ANONYMOUS`
+     -   Tokens retrieval was completed, but no tokens has been found.
+     -   Or auth session ended - `AUTH_SESSION_END` action was dispatched.
+ -   `FlowType.AUTHENTICATED` - `AUTH_SESSION_START` action was dispatched, so valid tokens are available, authorized user successfully fetched.
+
+**Such a variable is useful for deciding between auth. and non-auth. endpoints.**
+
 ## Table of contents
 
 ### Enumeration Members
@@ -18,7 +28,7 @@ Access token isn't avail. or valid, or auth. user isn't avail.
 
 #### Defined in
 
-[src/constants/index.ts:23](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L23)
+[src/constants/index.ts:49](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L49)
 
 ___
 
@@ -30,7 +40,7 @@ Access token is avail. and valid, and auth. user is avail.
 
 #### Defined in
 
-[src/constants/index.ts:27](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L27)
+[src/constants/index.ts:53](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L53)
 
 ___
 
@@ -42,4 +52,4 @@ Auth user and access token might be available – `flowType` hasn't been resolve
 
 #### Defined in
 
-[src/constants/index.ts:19](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L19)
+[src/constants/index.ts:45](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L45)

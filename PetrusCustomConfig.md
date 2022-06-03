@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[src/types/index.ts:290](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L290)
+[src/types/index.ts:290](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L290)
 
 ___
 
@@ -40,7 +40,7 @@ Initial state of the `entities` reducer.
 
 #### Defined in
 
-[src/types/index.ts:288](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L288)
+[src/types/index.ts:288](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L288)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:270](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L270)
+[src/types/index.ts:270](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L270)
 
 ___
 
@@ -64,7 +64,7 @@ Set a custom storage driver for a given `TokensPersistence`.
 
 #### Defined in
 
-[src/types/index.ts:295](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L295)
+[src/types/index.ts:295](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L295)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:272](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L272)
+[src/types/index.ts:272](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L272)
 
 ___
 
@@ -102,7 +102,7 @@ so you can set it on nested level or on different path.
 
 #### Defined in
 
-[src/types/index.ts:265](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L265)
+[src/types/index.ts:265](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L265)
 
 ___
 
@@ -112,4 +112,4 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:283](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/types/index.ts#L283)
+[src/types/index.ts:283](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L283)

@@ -1,5 +1,19 @@
 # Enumeration: AuthSession
 
+`SessionState` reflects current **auth** session state.
+
+-   It's initially set to `null`.
+-   Only `AUTH_SESSION_*` actions changes its value.
+
+Possible states:
+
+-   `null` - set initially
+-   `ACTIVE`
+    -   set by `AUTH_SESSION_START` (login is complete - access is avail. and auth. user is fetched) and `AUTH_SESSION_RESUME` (access token refreshment has been completed) actions
+    -   Access token is only valid in this state.
+-   `PAUSED` - set by `AUTH_SESSION_PAUSE` (access token refreshment has started)
+-   `INACTIVE` - set by `AUTH_SESSION_END` action (user logouts, token refreshment fails)
+
 ## Table of contents
 
 ### Enumeration Members
@@ -16,7 +30,7 @@
 
 #### Defined in
 
-[src/constants/index.ts:2](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L2)
+[src/constants/index.ts:17](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L17)
 
 ___
 
@@ -26,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:4](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L4)
+[src/constants/index.ts:19](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L19)
 
 ___
 
@@ -36,4 +50,4 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:3](https://github.com/AckeeCZ/petrus/blob/c82cbe2/src/constants/index.ts#L3)
+[src/constants/index.ts:18](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L18)
