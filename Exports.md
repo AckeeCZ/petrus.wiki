@@ -35,14 +35,9 @@
 - [checkAccessTokenExpiration](../wiki/Exports#checkaccesstokenexpiration)
 - [loginRequest](../wiki/Exports#loginrequest)
 - [logoutRequest](../wiki/Exports#logoutrequest)
+- [setTokensPersistence](../wiki/Exports#settokenspersistence)
 - [setUserWithTokens](../wiki/Exports#setuserwithtokens)
 - [terminate](../wiki/Exports#terminate)
-
-### Redux Action Creator
-
-### Override the default &#x60;tokensPersistence&#x60; value Variables
-
-- [setTokensPersistence](../wiki/Exports#settokenspersistence)
 
 ### Redux Action Type Variables
 
@@ -272,6 +267,44 @@ Triggers a user logout flow: tokens are cleared from a persistent storage and an
 
 ___
 
+### setTokensPersistence
+
+• `Const` **setTokensPersistence**: `ActionCreatorWithPayload`<[`TokensPersistence`](../wiki/TokensPersistence), ``"@@petrus/SET_TOKENS_PERSISTENCE"``\>
+
+**`example`**
+__1. Override the default `tokensPersistence` value:__
+```ts
+import { configure, TokensPersistence } from '@ackee/petrus';
+
+const { saga, reducer } = configure({
+    // ...
+    initialState: {
+        tokensPersistence: TokensPersistence.NONE,
+    },
+});
+```
+
+**`example`**
+__2. Set tokens persistence dynamically:__
+```ts
+import { put } from 'redux-saga/effects';
+import { setTokensPersistence, TokensPersistence } from '@ackee/petrus';
+
+function* disableTokensPersistence() {
+    yield put(setTokensPersistence(TokensPersistence.NONE));
+}
+
+function* enableTokensPersistence() {
+    yield put(setTokensPersistence(TokensPersistence.LOCAL));
+}
+```
+
+#### Defined in
+
+[modules/tokens/modules/storage/actions/index.ts:40](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/tokens/modules/storage/actions/index.ts#L40)
+
+___
+
 ### setUserWithTokens
 
 • `Const` **setUserWithTokens**: `ActionCreatorWithPreparedPayload`<[user: any, tokens: Tokens], { `tokens`: [`Tokens`](../wiki/Tokens) ; `user`: `any`  }, ``"@@petrus/SET_USER_WITH_TOKENS"``, `never`, `never`\>
@@ -325,48 +358,6 @@ This cancel the saga returned from the `configure` method.
 #### Defined in
 
 [services/actions/control.ts:14](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/services/actions/control.ts#L14)
-
-___
-
-## Redux Action Creator
-
-### Override the default &#x60;tokensPersistence&#x60; value Variables
-
-### setTokensPersistence
-
-• `Const` **setTokensPersistence**: `ActionCreatorWithPayload`<[`TokensPersistence`](../wiki/TokensPersistence), ``"@@petrus/SET_TOKENS_PERSISTENCE"``\>
-
-**`example`**
-```ts
-import { configure, TokensPersistence } from '@ackee/petrus';
-
-const { saga, reducer } = configure({
-    // ...
-    initialState: {
-        tokensPersistence: TokensPersistence.NONE,
-    },
-});
-```
-
-### Set tokens persistence dynamically
-
-**`example`**
-```ts
-import { put } from 'redux-saga/effects';
-import { setTokensPersistence, TokensPersistence } from '@ackee/petrus';
-
-function* disableTokensPersistence() {
-    yield put(setTokensPersistence(TokensPersistence.NONE));
-}
-
-function* enableTokensPersistence() {
-    yield put(setTokensPersistence(TokensPersistence.LOCAL));
-}
-```
-
-#### Defined in
-
-[modules/tokens/modules/storage/actions/index.ts:40](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/tokens/modules/storage/actions/index.ts#L40)
 
 ___
 
