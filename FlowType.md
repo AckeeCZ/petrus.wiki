@@ -28,7 +28,7 @@ Access token isn't avail. or valid, or auth. user isn't avail.
 
 #### Defined in
 
-[constants/index.ts:49](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L49)
+[constants/index.ts:49](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/constants/index.ts#L49)
 
 ___
 
@@ -40,7 +40,7 @@ Access token is avail. and valid, and auth. user is avail.
 
 #### Defined in
 
-[constants/index.ts:53](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L53)
+[constants/index.ts:53](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/constants/index.ts#L53)
 
 ___
 
@@ -52,4 +52,4 @@ Auth user and access token might be available – `flowType` hasn't been resolve
 
 #### Defined in
 
-[constants/index.ts:45](https://github.com/AckeeCZ/petrus/blob/45471db/src/constants/index.ts#L45)
+[constants/index.ts:45](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/constants/index.ts#L45)

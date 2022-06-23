@@ -1,12 +1,4 @@
-# Interface: PetrusConfig<User, Credentials, Logger\>
-
-## Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `User` | extends [`PetrusUser`](../wiki/Exports#petrususer) = [`PetrusUser`](../wiki/Exports#petrususer) |
-| `Credentials` | extends [`PetrusCredentials`](../wiki/Exports#petruscredentials) = [`PetrusCredentials`](../wiki/Exports#petruscredentials) |
-| `Logger` | extends [`PetrusLogger`](../wiki/Exports#petruslogger) = [`PetrusLogger`](../wiki/Exports#petruslogger) |
+# Interface: PetrusConfig
 
 ## Table of contents
 
@@ -33,13 +25,13 @@
 
 | Name | Type |
 | :------ | :------ |
-| `authenticate?` | (`credentails`: `Credentials`) => `HandlerReturnValue`<{ `tokens`: [`PetrusTokens`](../wiki/Exports#petrustokens) ; `user?`: ``null`` \| `User`  }\> |
-| `getAuthUser` | (`tokens`: [`PetrusTokens`](../wiki/Exports#petrustokens)) => `HandlerReturnValue`<`User`\> |
-| `refreshTokens` | (`tokens`: `Required`<[`PetrusTokens`](../wiki/Exports#petrustokens)\>) => `HandlerReturnValue`<[`PetrusTokens`](../wiki/Exports#petrustokens)\> |
+| `authenticate?` | (`credentails`: `void`) => `HandlerReturnValue`<{ `tokens`: [`Tokens`](../wiki/Tokens) ; `user?`: `any`  }\> |
+| `getAuthUser` | (`tokens`: [`Tokens`](../wiki/Tokens)) => `any` |
+| `refreshTokens` | (`tokens`: `Required`<[`Tokens`](../wiki/Tokens)\>) => `HandlerReturnValue`<[`Tokens`](../wiki/Tokens)\> |
 
 #### Defined in
 
-[types/index.ts:201](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L201)
+[types/index.ts:217](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L217)
 
 ___
 
@@ -49,17 +41,17 @@ ___
 
 #### Defined in
 
-[types/index.ts:45](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L45)
+[types/index.ts:61](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L61)
 
 ___
 
 ### logger
 
-• **logger**: `Logger`
+• **logger**: [`PetrusLogger`](../wiki/Exports#petruslogger)
 
 #### Defined in
 
-[types/index.ts:41](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L41)
+[types/index.ts:57](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L57)
 
 ___
 
@@ -86,7 +78,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:221](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L221)
+[types/index.ts:239](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L239)
 
 ___
 
@@ -150,15 +142,15 @@ ___
 | `fetchAccessToken` | (`searchParams`: `Record`<`string`, `any`\>) => `HandlerReturnValue`<{ `accessToken`: `string` ; `expiresIn?`: `string` \| `number` ; `refreshToken?`: `string`  }\> \| () => `void` | This method is called after 'parseRedirectUrlParams', but only if those search params don't include `accessToken` property. |
 | `origin` | `string` | Origin of your app: `window.location.origin`  **`default`** '' |
 | `redirectPathname` | `string` | Pathname of redirect URL  **`default`** '/oauth/redirect' |
-| `enforceAccessTokenScheme` | (`searchParams`: `Record`<`string`, `any`\>) => `HandlerReturnValue`<{ `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>\> | - It creates and `accessToken` object from provided `searchParams`. - This method is called when access token is available.  **`default`** 'src/modules/oAuth/config/enforceAccessTokenScheme' |
-| `enforceRefreshTokenScheme` | (`searchParams`: `Record`<`string`, `any`\>) => `HandlerReturnValue`<`undefined` \| { `token`: `string`  } & `Record`<`string`, `any`\>\> | - It creates and `refreshToken` object from provided `searchParams`. - This method is called when access token is available.  **`default`** 'src/modules/oAuth/config/enforceRefreshTokenScheme' |
+| `enforceAccessTokenScheme` | (`searchParams`: `Record`<`string`, `any`\>) => `HandlerReturnValue`<{ `expiration?`: ``null`` \| `string` ; `token`: `string`  }\> | - It creates and `accessToken` object from provided `searchParams`. - This method is called when access token is available.  **`default`** 'src/modules/oAuth/config/enforceAccessTokenScheme' |
+| `enforceRefreshTokenScheme` | (`searchParams`: `Record`<`string`, `any`\>) => `HandlerReturnValue`<`undefined` \| { `token`: `string`  }\> | - It creates and `refreshToken` object from provided `searchParams`. - This method is called when access token is available.  **`default`** 'src/modules/oAuth/config/enforceRefreshTokenScheme' |
 | `parseRedirectUrlParams` | (`location`: `Location`) => `HandlerReturnValue`<`Record`<`string`, `any`\>\> | Parse search params from URL. It must handle both `location.search` and `location.hash`: - `/oauth/redirect?access_token=123` - `/oauth/redirect#access_token=123`  **`default`** 'src/modules/oAuth/config/getSearchParams' |
-| `processTokens` | (`accessToken`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  } & `Record`<`string`, `any`\>, `refreshToken`: `undefined` \| { `token`: `string`  } & `Record`<`string`, `any`\>) => `HandlerReturnValue`<``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens)\> | This is final OAuth method in this custom flow that combines the results of `enforceAccessTokenScheme` and `enforceRefreshTokenScheme` to the `PetrusTokens` object or `null` if accessToken isn't available (for example due to authentication error).  **`default`** 'src/modules/oAuth/config/processTokens' |
+| `processTokens` | (`accessToken`: { `expiration?`: ``null`` \| `string` ; `token`: `string`  }, `refreshToken`: `undefined` \| { `token`: `string`  }) => `HandlerReturnValue`<``null`` \| [`Tokens`](../wiki/Tokens)\> | This is final OAuth method in this custom flow that combines the results of `enforceAccessTokenScheme` and `enforceRefreshTokenScheme` to the `PetrusTokens` object or `null` if accessToken isn't available (for example due to authentication error).  **`default`** 'src/modules/oAuth/config/processTokens' |
 | `validateRedirectUrl` | (`oAuth`: { enabled: boolean; origin: string; redirectPathname: string; validateRedirectUrl: (oAuth: ..., location: Location) =\> boolean; parseRedirectUrlParams: (location: Location) =\> HandlerReturnValue<...\>; fetchAccessToken: ((searchParams: Record<...\>) =\> HandlerReturnValue<...\>) \| (() =\> void); enforceAccessTokenScheme:..., `location`: `Location`) => `boolean` | Validate the current URL on initialization, if the URL is valid, the 'parseRedirectUrlParams' method is called.  **`default`** 'src/modules/oAuth/config/validateRedirectUrl' |
 
 #### Defined in
 
-[types/index.ts:95](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L95)
+[types/index.ts:111](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L111)
 
 ___
 
@@ -178,25 +170,19 @@ ___
 
 #### Defined in
 
-[types/index.ts:164](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L164)
+[types/index.ts:180](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L180)
 
 ## Methods
 
 ### selector
 
-▸ **selector**<`AppState`\>(`state`): `CombinedState`<`Object`\>
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `AppState` | extends `Record`<`string`, `any`\> = `Record`<`string`, `any`\> |
+▸ **selector**(`state`): `CombinedState`<`Object`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `state` | `AppState` |
+| `state` | `any` |
 
 #### Returns
 
@@ -204,4 +190,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:43](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L43)
+[types/index.ts:59](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L59)

@@ -1,4 +1,4 @@
-## @ackee/petrus - v5.3.6
+## @ackee/petrus - v6.0.0-beta.0
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)

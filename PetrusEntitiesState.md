@@ -1,10 +1,4 @@
-# Interface: PetrusEntitiesState<User\>
-
-## Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `User` | extends [`PetrusUser`](../wiki/Exports#petrususer) |
+# Interface: PetrusEntitiesState
 
 ## Table of contents
 
@@ -26,7 +20,7 @@
 
 #### Defined in
 
-[types/index.ts:252](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L252)
+[types/index.ts:270](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L270)
 
 ___
 
@@ -38,19 +32,19 @@ ___
 
 #### Defined in
 
-[types/index.ts:247](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L247)
+[types/index.ts:265](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L265)
 
 ___
 
 ### tokens
 
-• **tokens**: ``null`` \| [`PetrusTokens`](../wiki/Exports#petrustokens)
+• **tokens**: ``null`` \| [`Tokens`](../wiki/Tokens)
 
 **`initial`** null
 
 #### Defined in
 
-[types/index.ts:242](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L242)
+[types/index.ts:260](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L260)
 
 ___
 
@@ -62,16 +56,16 @@ ___
 
 #### Defined in
 
-[types/index.ts:232](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L232)
+[types/index.ts:250](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L250)
 
 ___
 
 ### user
 
-• **user**: ``null`` \| `User`
+• **user**: `any`
 
 **`initial`** null
 
 #### Defined in
 
-[types/index.ts:237](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L237)
+[types/index.ts:255](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L255)

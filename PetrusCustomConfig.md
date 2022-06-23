@@ -1,12 +1,10 @@
-# Interface: PetrusCustomConfig<User, Credentials, Config\>
+# Interface: PetrusCustomConfig<Config\>
 
 ## Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `User` | extends [`PetrusUser`](../wiki/Exports#petrususer) = [`PetrusUser`](../wiki/Exports#petrususer) |
-| `Credentials` | extends [`PetrusCredentials`](../wiki/Exports#petruscredentials) = [`PetrusCredentials`](../wiki/Exports#petruscredentials) |
-| `Config` | extends [`PetrusConfig`](../wiki/PetrusConfig)<`User`, `Credentials`\> = [`PetrusConfig`](../wiki/PetrusConfig)<`User`, `Credentials`\> |
+| `Config` | extends [`PetrusConfig`](../wiki/PetrusConfig) = [`PetrusConfig`](../wiki/PetrusConfig) |
 
 ## Table of contents
 
@@ -28,19 +26,19 @@
 
 #### Defined in
 
-[types/index.ts:290](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L290)
+[types/index.ts:304](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L304)
 
 ___
 
 ### initialState
 
-• `Optional` **initialState**: `Partial`<[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)<`User`\>\>
+• `Optional` **initialState**: `Partial`<[`PetrusEntitiesState`](../wiki/PetrusEntitiesState)\>
 
 Initial state of the `entities` reducer.
 
 #### Defined in
 
-[types/index.ts:288](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L288)
+[types/index.ts:302](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L302)
 
 ___
 
@@ -52,19 +50,19 @@ ___
 
 #### Defined in
 
-[types/index.ts:270](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L270)
+[types/index.ts:284](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L284)
 
 ___
 
 ### mapStorageDriverToTokensPersistence
 
-• `Optional` **mapStorageDriverToTokensPersistence**: `Partial`<`Record`<[`TokensPersistence`](../wiki/TokensPersistence), [`StorageDriver`](../wiki/Exports#storagedriver)\>\>
+• `Optional` **mapStorageDriverToTokensPersistence**: `Partial`<`Record`<[`TokensPersistence`](../wiki/TokensPersistence), `StorageDriver`\>\>
 
 Set a custom storage driver for a given `TokensPersistence`.
 
 #### Defined in
 
-[types/index.ts:295](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L295)
+[types/index.ts:309](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L309)
 
 ___
 
@@ -87,7 +85,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:272](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L272)
+[types/index.ts:286](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L286)
 
 ___
 
@@ -102,7 +100,7 @@ so you can set it on nested level or on different path.
 
 #### Defined in
 
-[types/index.ts:265](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L265)
+[types/index.ts:279](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L279)
 
 ___
 
@@ -112,4 +110,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:283](https://github.com/AckeeCZ/petrus/blob/45471db/src/types/index.ts#L283)
+[types/index.ts:297](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L297)
