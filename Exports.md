@@ -19,7 +19,6 @@
 
 ### Type Aliases
 
-- [AppRootState](../wiki/Exports#approotstate)
 - [PetrusCredentials](../wiki/Exports#petruscredentials)
 - [PetrusLogger](../wiki/Exports#petruslogger)
 - [PetrusOAuth](../wiki/Exports#petrusoauth)
@@ -29,7 +28,6 @@
 
 ### Other Variables
 
-- [loginReset](../wiki/Exports#loginreset)
 - [storageDrivers](../wiki/Exports#storagedrivers)
 
 ### Redux Action Creator Variables
@@ -58,12 +56,9 @@
 - [LOGIN\_SUCCESS](../wiki/Exports#login_success)
 - [RETRIEVE\_TOKENS\_REQUEST](../wiki/Exports#retrieve_tokens_request)
 - [RETRIEVE\_TOKENS\_RESOLVE](../wiki/Exports#retrieve_tokens_resolve)
+- [loginReset](../wiki/Exports#loginreset)
 
-### HOC Functions
-
-- [authorizable](../wiki/Exports#authorizable)
-
-### Other Functions
+### Configure Functions
 
 - [configure](../wiki/Exports#configure)
 
@@ -95,16 +90,6 @@
 
 ## Type Aliases
 
-### AppRootState
-
-Ƭ **AppRootState**: `Petrus.ConfigureAppRootState` extends { `value`: `unknown`  } ? `Petrus.ConfigureAppRootState`[``"value"``] : `any`
-
-#### Defined in
-
-[types/index.ts:43](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L43)
-
-___
-
 ### PetrusCredentials
 
 Ƭ **PetrusCredentials**: `Petrus.ConfigureCredentials` extends { `value`: `unknown`  } ? `Petrus.ConfigureCredentials`[``"value"``] : `void`
@@ -128,7 +113,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:51](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L51)
+[types/index.ts:54](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L54)
 
 ___
 
@@ -144,7 +129,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:47](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L47)
+[types/index.ts:50](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L50)
 
 ___
 
@@ -177,16 +162,6 @@ ___
 [types/index.ts:19](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L19)
 
 ## Other Variables
-
-### loginReset
-
-• `Const` **loginReset**: `ActionCreatorWithoutPayload`<``"@@petrus/LOGIN_RESET"``\> = `login.reset`
-
-#### Defined in
-
-[modules/auth-session/actions/login.ts:52](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L52)
-
-___
 
 ### storageDrivers
 
@@ -490,7 +465,7 @@ Triggered on failed login.
 
 #### Defined in
 
-[modules/auth-session/actions/login.ts:82](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L82)
+[modules/auth-session/actions/login.ts:85](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L85)
 
 ___
 
@@ -518,7 +493,7 @@ function* handleLogin() {
 
 #### Defined in
 
-[modules/auth-session/actions/login.ts:75](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L75)
+[modules/auth-session/actions/login.ts:78](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L78)
 
 ___
 
@@ -544,75 +519,17 @@ This action contains `payload.tokensRetrieved` flag with the tokens retrieval re
 
 [modules/tokens/modules/retrieval/actions/index.ts:33](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/tokens/modules/retrieval/actions/index.ts#L33)
 
-## HOC Functions
+___
 
-### authorizable
+### loginReset
 
-▸ **authorizable**<`Props`\>(`AuthorizableComponent`, `Firewall`, `Loader`): (`props`: `Props`) => `Element`
-
-High order component that based on current state of the `auth` reducer renders one of these components:
-
-  -   `AuthorizableComponent` it is rendered only if an authorized user had been fetched (-> `state.auth.user`)
-  -   `Firewall` is rendered if application isn't authorized
-  -   `Loader` (optional) is renderer whenever the app can't determinate if it's authorized or not (e.g. when app is loading and it doesn't know yet if tokens are available or not)
-
-**`deprecated`** Use `Authenticated` component instead.
-
-**`example`**
-```js
-import React from 'react';
-import { authorizable } from '@ackee/petrus';
-
-const AuthContent = <div>User is logged in</div>;
-const Firewall = <div>Please login</div>;
-const Loader = <div>Loading...</div>;
-
-const AuthorizedComponent = authorizable(AuthContent, Firewall, Loader);
-
-export default AuthorizedComponent;
-```
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `Props` | extends `Object` |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `AuthorizableComponent` | `ComponentType`<`Props`\> |
-| `Firewall` | `undefined` \| `ElementType`<`any`\> |
-| `Loader` | `undefined` \| `ElementType`<`any`\> |
-
-#### Returns
-
-`fn`
-
-▸ (`props`): `Element`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `props` | `Props` |
-
-##### Returns
-
-`Element`
-
-| Name | Type |
-| :------ | :------ |
-| `displayName` | `string` |
+• `Const` **loginReset**: `ActionCreatorWithoutPayload`<``"@@petrus/LOGIN_RESET"``\> = `login.reset`
 
 #### Defined in
 
-[HOC/authorizable.tsx:32](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/HOC/authorizable.tsx#L32)
+[modules/auth-session/actions/login.ts:55](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/modules/auth-session/actions/login.ts#L55)
 
-___
-
-## Other Functions
+## Configure Functions
 
 ### configure
 
@@ -715,7 +632,7 @@ ___
 
 #### Defined in
 
-[configure/index.ts:91](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/configure/index.ts#L91)
+[configure/index.ts:92](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/configure/index.ts#L92)
 
 ___
 
