@@ -5,7 +5,6 @@
 ### Properties
 
 - [handlers](../wiki/PetrusConfig#handlers)
-- [initialized](../wiki/PetrusConfig#initialized)
 - [logger](../wiki/PetrusConfig#logger)
 - [mapStorageDriverToTokensPersistence](../wiki/PetrusConfig#mapstoragedrivertotokenspersistence)
 - [oAuth](../wiki/PetrusConfig#oauth)
@@ -31,17 +30,7 @@
 
 #### Defined in
 
-[types/index.ts:220](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L220)
-
-___
-
-### initialized
-
-• **initialized**: `boolean`
-
-#### Defined in
-
-[types/index.ts:64](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L64)
+[types/index.ts:232](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L232)
 
 ___
 
@@ -51,7 +40,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:60](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L60)
+[types/index.ts:69](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L69)
 
 ___
 
@@ -78,7 +67,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:242](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L242)
+[types/index.ts:254](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L254)
 
 ___
 
@@ -150,7 +139,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:114](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L114)
+[types/index.ts:126](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L126)
 
 ___
 
@@ -170,7 +159,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:183](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L183)
+[types/index.ts:195](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L195)
 
 ## Methods
 
@@ -190,4 +179,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:62](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L62)
+[types/index.ts:71](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L71)

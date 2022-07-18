@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[types/index.ts:26](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L26)
+[types/index.ts:37](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L37)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:34](https://github.com/AckeeCZ/petrus/blob/e0f76a8/src/types/index.ts#L34)
+[types/index.ts:45](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/types/index.ts#L45)
