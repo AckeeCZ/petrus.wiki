@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[components/Authenticated/Authenticated.tsx:7](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/components/Authenticated/Authenticated.tsx#L7)
+[src/components/Authenticated/Authenticated.tsx:7](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/components/Authenticated/Authenticated.tsx#L7)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[components/Authenticated/Authenticated.tsx:8](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/components/Authenticated/Authenticated.tsx#L8)
+[src/components/Authenticated/Authenticated.tsx:8](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/components/Authenticated/Authenticated.tsx#L8)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[components/Authenticated/Authenticated.tsx:6](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/components/Authenticated/Authenticated.tsx#L6)
+[src/components/Authenticated/Authenticated.tsx:6](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/components/Authenticated/Authenticated.tsx#L6)

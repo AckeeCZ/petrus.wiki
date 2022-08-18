@@ -21,7 +21,7 @@ Tokens persistence defines how and where will be tokens stored and when they wil
 
 #### Defined in
 
-[modules/tokens/modules/storage/constants/index.ts:9](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/modules/tokens/modules/storage/constants/index.ts#L9)
+[src/modules/tokens/modules/storage/constants/index.ts:9](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/modules/tokens/modules/storage/constants/index.ts#L9)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[modules/tokens/modules/storage/constants/index.ts:8](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/modules/tokens/modules/storage/constants/index.ts#L8)
+[src/modules/tokens/modules/storage/constants/index.ts:8](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/modules/tokens/modules/storage/constants/index.ts#L8)
 
 ___
 
@@ -41,4 +41,4 @@ ___
 
 #### Defined in
 
-[modules/tokens/modules/storage/constants/index.ts:10](https://github.com/AckeeCZ/petrus/blob/329f3fb/src/modules/tokens/modules/storage/constants/index.ts#L10)
+[src/modules/tokens/modules/storage/constants/index.ts:10](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/modules/tokens/modules/storage/constants/index.ts#L10)
