@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[src/config/index.ts:38](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L38)
+[src/config/index.ts:38](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L38)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:19](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L19)
+[src/config/index.ts:19](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L19)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:35](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L35)
+[src/config/index.ts:35](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L35)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:31](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L31)
+[src/config/index.ts:31](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L31)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:36](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L36)
+[src/config/index.ts:36](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L36)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:21](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L21)
+[src/config/index.ts:21](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L21)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:22](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L22)
+[src/config/index.ts:22](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L22)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:24](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L24)
+[src/config/index.ts:24](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L24)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:23](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L23)
+[src/config/index.ts:23](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L23)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:25](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L25)
+[src/config/index.ts:25](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L25)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:26](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L26)
+[src/config/index.ts:26](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L26)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:32](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L32)
+[src/config/index.ts:32](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L32)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:33](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L33)
+[src/config/index.ts:33](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L33)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:34](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L34)
+[src/config/index.ts:34](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L34)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:37](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L37)
+[src/config/index.ts:37](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L37)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:39](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L39)
+[src/config/index.ts:39](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L39)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:40](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L40)
+[src/config/index.ts:40](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L40)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:29](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L29)
+[src/config/index.ts:29](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L29)
 
 ___
 
@@ -212,4 +212,4 @@ ___
 
 #### Defined in
 
-[src/config/index.ts:28](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/config/index.ts#L28)
+[src/config/index.ts:28](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/config/index.ts#L28)

@@ -30,7 +30,7 @@ Possible states:
 
 #### Defined in
 
-[src/constants/index.ts:17](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/constants/index.ts#L17)
+[src/constants/index.ts:17](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/constants/index.ts#L17)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:19](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/constants/index.ts#L19)
+[src/constants/index.ts:19](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/constants/index.ts#L19)
 
 ___
 
@@ -50,4 +50,4 @@ ___
 
 #### Defined in
 
-[src/constants/index.ts:18](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/constants/index.ts#L18)
+[src/constants/index.ts:18](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/constants/index.ts#L18)

@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/types/index.ts:232](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L232)
+[src/types/index.ts:232](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L232)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:69](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L69)
+[src/types/index.ts:69](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L69)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:254](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L254)
+[src/types/index.ts:254](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L254)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:126](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L126)
+[src/types/index.ts:126](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L126)
 
 ___
 
@@ -159,7 +159,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:195](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L195)
+[src/types/index.ts:195](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L195)
 
 ## Methods
 
@@ -179,4 +179,4 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:71](https://github.com/AckeeCZ/petrus/blob/d5cf6a4/src/types/index.ts#L71)
+[src/types/index.ts:71](https://github.com/AckeeCZ/petrus/blob/8ca92fc/src/types/index.ts#L71)
